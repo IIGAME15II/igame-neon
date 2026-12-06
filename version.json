@@ -1,5 +1,5 @@
 {
-  "version": "2.2.0",
-  "downloadUrl": "https://raw.githubusercontent.com/IIGAME15II/igame-neon/main/IGAME_Neon_v2_2.ps1",
-  "changelog": "ترقية الواجهة إلى تصميم احترافي بدون إطار (Frameless WindowChrome)، أنيميشن انزلاق وتلاشي سلس بين القوائم، أنيميشن حركة المفاتيح وشريط التقدم، وبطاقات KPI حية."
+    "changelog":  "أيقونة جديدة، 48 تويك احترافي، تبويب فحص النظام، وسحب النافذة بسلاسة.",
+    "version":  "2.6.0",
+    "downloadUrl":  "https://raw.githubusercontent.com/IIGAME15II/igame-neon/main/IGAME_Tweaks.exe"
 }
