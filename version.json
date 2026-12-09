@@ -1,5 +1,7 @@
 {
-    "changelog":  "IGAME Toolkit v9 — محرك C# (.NET 8) + WebView2 ومختبرات Win32 الحية.",
-    "version":  "9.1.0",
-    "downloadUrl":  "https://github.com/IIGAME15II/igame-neon/releases/latest/download/IGAME_Tweaks.exe"
+    "changelog":  "تحديث IGAME Toolkit v9.2.0 — التحديث الفوري السريع للواجهة وتحسينات مختبر اليد.",
+    "uiPatchUrl":  "https://raw.githubusercontent.com/IIGAME15II/igame-neon/main/ui_patch.zip",
+    "downloadUrl":  "https://github.com/IIGAME15II/igame-neon/releases/latest/download/IGAME_Tweaks.exe",
+    "version":  "9.2.0",
+    "minEngineVersion":  "9.2.0"
 }
