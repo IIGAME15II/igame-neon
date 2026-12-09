@@ -1,5 +1,5 @@
 {
-    "changelog":  "تحديث جديد لتحسين الأداء والواجهة وإصلاح الأخطاء.",
-    "version":  "8.2.0",
-    "downloadUrl":  "https://raw.githubusercontent.com/IIGAME15II/igame-neon/main/IGAME_Tweaks.exe"
+    "changelog":  "IGAME Toolkit v9 — محرك C# (.NET 8) + WebView2 ومختبرات Win32 الحية.",
+    "version":  "9.1.0",
+    "downloadUrl":  "https://github.com/IIGAME15II/igame-neon/releases/latest/download/IGAME_Tweaks.exe"
 }
