@@ -1,7 +1,8 @@
 {
-    "changelog":  "تحديث IGAME Toolkit v9.2.0 — التحديث الفوري السريع للواجهة وتحسينات مختبر اليد.",
-    "uiPatchUrl":  "https://raw.githubusercontent.com/IIGAME15II/igame-neon/main/ui_patch.zip",
-    "downloadUrl":  "https://github.com/IIGAME15II/igame-neon/releases/latest/download/IGAME_Tweaks.exe",
+    "changelog":  "إصدار IGAME Toolkit v9.2.0 — برنامج التثبيت الكامل (Setup.exe) والنسخة المحمولة مع إصلاح النشر والتحديثات على GitHub.",
     "version":  "9.2.0",
-    "minEngineVersion":  "9.2.0"
+    "uiPatchUrl":  "https://raw.githubusercontent.com/IIGAME15II/igame-neon/main/ui_patch.zip",
+    "downloadUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v9.2.0/IGAME_Tweaks.exe",
+    "minEngineVersion":  "9.2.0",
+    "setupUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v9.2.0/IGAME_Tweaks_Setup.exe"
 }
