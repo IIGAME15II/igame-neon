@@ -1,8 +1,8 @@
 {
-    "changelog":  "إصدار IGAME Toolkit v9.2.0 — برنامج التثبيت الكامل (Setup.exe) والنسخة المحمولة مع إصلاح النشر والتحديثات على GitHub.",
-    "version":  "9.2.0",
+    "version":  "10.5.3",
+    "minEngineVersion":  "10.5.3",
+    "downloadUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.5.3/IGAME_Tweaks_Setup.exe",
+    "setupUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.5.3/IGAME_Tweaks_Setup.exe",
     "uiPatchUrl":  "https://raw.githubusercontent.com/IIGAME15II/igame-neon/main/ui_patch.zip",
-    "downloadUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v9.2.0/IGAME_Tweaks.exe",
-    "minEngineVersion":  "9.2.0",
-    "setupUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v9.2.0/IGAME_Tweaks_Setup.exe"
+    "changelog":  "تحديث IGAME Toolkit v10.5.3 — هوية Obsidian Matte الفاخرة + محرك التموج السائل الحقيقي المتوازن مع وضوح قراءة كامل + تسريع فوري لاستجابة تفعيل واسترجاع التويكات + إصلاح شامل لجميع التويكات والمحركات."
 }
