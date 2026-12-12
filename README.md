@@ -1,3 +1,3 @@
-# IGAME
+# IGAME Core
 
-**[Download IGAME_Tweaks_Setup.exe](https://github.com/IIGAME15II/igame-neon/releases/latest/download/IGAME_Tweaks_Setup.exe)**
+**[Download IGAME_Core_Setup.exe](https://github.com/IIGAME15II/igame-neon/releases/latest/download/IGAME_Core_Setup.exe)**
