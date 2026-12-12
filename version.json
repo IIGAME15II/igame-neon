@@ -1,8 +1,8 @@
 {
-    "version":  "10.5.4",
-    "minEngineVersion":  "10.5.4",
-    "downloadUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.5.4/IGAME_Core_Setup.exe",
-    "setupUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.5.4/IGAME_Core_Setup.exe",
+    "version":  "10.7.1",
+    "minEngineVersion":  "10.7.1",
+    "downloadUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.7.1/IGAME_Core_Setup.exe",
+    "setupUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.7.1/IGAME_Core_Setup.exe",
     "uiPatchUrl":  "https://raw.githubusercontent.com/IIGAME15II/igame-neon/main/ui_patch.zip",
-    "changelog":  "IGAME Core v10.5.4"
+    "changelog":  "• تحويل DLSS Preset إلى K للألعاب التنافسية (أخف على RTX 20/30/40) و L لألعاب التختيم\n• تقسيم التعديلات الخاصة إلى 5 أقسام واضحة حسب الغرض\n• تطوير مركز بث OBS بمحرك أفضل إعدادات حسب جهازك + 8 وزنيات لمنع الثقل وتأخير الاستجابة\n• إضافة أيقونة وتنبيه التحديث المتوهج في الشريط العلوي والجانبي"
 }
